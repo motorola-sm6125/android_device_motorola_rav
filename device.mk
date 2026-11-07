@@ -14,6 +14,9 @@ PRODUCT_PACKAGES += \
     ServiceWifiRes-XT2045-3-Overlay \
     SystemUIRes-Rav-Overlay
 
+# Partitions
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
