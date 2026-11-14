@@ -7,6 +7,11 @@
 TARGET_SCREEN_HEIGHT := 1560
 TARGET_SCREEN_WIDTH := 720
 
+# Init
+PRODUCT_PACKAGES += \
+    fstab.qcom \
+    fstab.qcom.ramdisk
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkRes-Rav-Overlay \
