@@ -24,9 +24,6 @@ TARGET_COPY_OUT_ODM := odm
 TARGET_COPY_OUT_PRODUCT := product
 TARGET_COPY_OUT_SYSTEM_EXT := system_ext
 
-# Recovery
-BOARD_INCLUDE_RECOVERY_DTBO := true
-
 # Include the common OEM chipset BoardConfig.
 include device/motorola/sm6125-common/BoardConfigCommon.mk
 
@@ -34,6 +31,10 @@ DEVICE_PATH := device/motorola/rav
 
 # Kernel
 TARGET_KERNEL_CONFIG += vendor/motorola/rav.config
+
+# Recovery
+BOARD_INCLUDE_RECOVERY_DTBO := true
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.qcom
 
 # Include the proprietary files BoardConfig.
 include vendor/motorola/rav/BoardConfigVendor.mk
