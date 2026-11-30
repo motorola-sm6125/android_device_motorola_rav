@@ -10,6 +10,9 @@ AB_OTA_PARTITIONS += \
     system_ext \
     recovery
 
+# Display
+TARGET_SCREEN_DENSITY := 320
+
 # Partitions
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 1073741824
