@@ -9,3 +9,10 @@ prebuilt_etc {
     soc_specific: true,
     ramdisk_available: true,
 }
+
+prebuilt_etc {
+    name: "init.mmi.overlay.rc",
+    src: "init.mmi.overlay.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
