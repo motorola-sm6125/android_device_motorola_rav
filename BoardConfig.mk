@@ -40,5 +40,8 @@ TARGET_KERNEL_CONFIG += vendor/motorola/rav.config
 BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.qcom
 
+# SEPolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # Include the proprietary files BoardConfig.
 include vendor/motorola/rav/BoardConfigVendor.mk
