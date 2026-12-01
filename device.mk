@@ -14,7 +14,8 @@ TARGET_SCREEN_WIDTH := 720
 # Init
 PRODUCT_PACKAGES += \
     fstab.qcom \
-    fstab.qcom.ramdisk
+    fstab.qcom.ramdisk \
+    init.mmi.overlay.rc
 
 # Overlay
 PRODUCT_PACKAGES += \
