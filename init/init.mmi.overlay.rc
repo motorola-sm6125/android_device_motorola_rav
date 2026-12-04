@@ -13,7 +13,7 @@ on property:sys.boot_completed=1
     start capsense_reset
 
 on early-init
-    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules mmi_annotate mmi_info mmi_sys_temp sensors_class qpnp-smbcharger-mmi tps61280-regulator focaltech_0flash_mmi nova_0flash_mmi himax_v2_mmi himax_v2_mmi_hx83112 sx933x_sar abov_sar sx932x_sar stmvl53l1
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules mmi_annotate mmi_info mmi_sys_temp sensors_class qpnp-smbcharger-mmi tps61280-regulator focaltech_0flash_mmi nova_0flash_mmi himax_v2_mmi_hx83102d himax_v2_mmi_hx83112 himax_v2_mmi sx933x_sar abov_sar sx932x_sar stmvl53l1
 
 on init
    # Change ownership for for HBM feature
