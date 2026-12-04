@@ -3,6 +3,17 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworkRes-Rav-Overlay \
+    Regulatory-XT2045-1-Overlay \
+    Regulatory-XT2045-2-Overlay \
+    Regulatory-XT2045-3-Overlay \
+    Regulatory-XT2045-6-Overlay \
+    ServiceWifiRes-Rav-Overlay \
+    ServiceWifiRes-XT2045-3-Overlay \
+    SystemUIRes-Rav-Overlay
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
