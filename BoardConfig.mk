@@ -36,6 +36,9 @@ DEVICE_PATH := device/motorola/rav
 # Kernel
 TARGET_KERNEL_CONFIG += vendor/motorola/rav.config
 
+# Properties
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
+
 # Recovery
 BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.qcom

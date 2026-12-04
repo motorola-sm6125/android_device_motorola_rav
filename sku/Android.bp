@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "hardware.sku.XT2045-3.prop",
+    src: "hardware.sku.XT2045-3.prop",
+    sub_dir: "props",
+    product_specific: true,
+}
