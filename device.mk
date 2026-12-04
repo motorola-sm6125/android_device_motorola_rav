@@ -31,6 +31,10 @@ PRODUCT_PACKAGES += \
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Properties
+PRODUCT_PACKAGES += \
+    hardware.sku.XT2045-3.prop
+
 # Shipping API
 PRODUCT_SHIPPING_API_LEVEL := 29
 
