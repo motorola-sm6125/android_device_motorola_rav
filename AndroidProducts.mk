@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_rav.mk
+    $(LOCAL_DIR)/custom_rav.mk

@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from rav device
 $(call inherit-product, device/motorola/rav/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common AOSP stuff.
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_rav
+PRODUCT_NAME := custom_rav
 PRODUCT_DEVICE := rav
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
